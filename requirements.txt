@@ -1,0 +1,5 @@
+ragas
+openai
+python-dotenv
+numpy
+pandas
