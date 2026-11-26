@@ -1,17 +1,18 @@
-# Environment
-.venv/
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 
-# Python
+# Virtual environment
+.venv/
+
+# Python cache
 __pycache__/
 *.py[cod]
 
 # IDE
 .vscode/
 .idea/
-
-# Testing
-.pytest_cache/
 
 # Generated reports
 reports/*.csv
